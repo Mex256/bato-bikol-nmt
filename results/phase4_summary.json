@@ -1,0 +1,80 @@
+{
+  "test_set_size": 228,
+  "gpu_device": "Tesla T4",
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "adapter_config": {
+    "r": 16,
+    "lora_alpha": 32,
+    "target_modules": [
+      "v_proj",
+      "q_proj"
+    ]
+  },
+  "metrics_tagalog_to_bato_bikol": {
+    "zero_shot_beam4": {
+      "BLEU": 0.33,
+      "chrF++": 7.04,
+      "TER": 103.77,
+      "BLEU_signature": "BLEU = 0.33 14.7/1.1/0.1/0.1 (BP = 0.587 ratio = 0.653 hyp_len = 1341 ref_len = 2055)"
+    },
+    "lora_beam4": {
+      "BLEU": 42.94,
+      "chrF++": 64.82,
+      "TER": 36.9,
+      "BLEU_signature": "BLEU = 42.94 72.2/50.4/36.2/27.8 (BP = 0.982 ratio = 0.982 hyp_len = 2018 ref_len = 2055)"
+    },
+    "zero_shot_greedy": {
+      "BLEU": 0.37,
+      "chrF++": 7.85,
+      "TER": 103.27,
+      "BLEU_signature": "BLEU = 0.37 15.1/1.1/0.1/0.1 (BP = 0.685 ratio = 0.726 hyp_len = 1491 ref_len = 2055)"
+    },
+    "lora_greedy": {
+      "BLEU": 40.73,
+      "chrF++": 63.38,
+      "TER": 39.18,
+      "BLEU_signature": "BLEU = 40.73 70.5/48.3/33.8/25.0 (BP = 0.989 ratio = 0.989 hyp_len = 2033 ref_len = 2055)"
+    },
+    "paired_bootstrap_significance": {
+      "BLEU_delta_95CI": [
+        38.69,
+        46.75
+      ],
+      "BLEU_p_value": 0.0,
+      "chrFpp_delta_95CI": [
+        55.02,
+        60.62
+      ],
+      "chrFpp_p_value": 0.0,
+      "TER_delta_95CI": [
+        -70.01,
+        -63.66
+      ],
+      "TER_p_value": 0.0
+    }
+  },
+  "metrics_bato_bikol_to_tagalog": {
+    "zero_shot_beam4": {
+      "BLEU": 12.07,
+      "chrF++": 40.4,
+      "TER": 87.31,
+      "BLEU_signature": "BLEU = 12.07 40.7/16.8/7.9/3.9 (BP = 1.000 ratio = 1.173 hyp_len = 2332 ref_len = 1988)"
+    },
+    "lora_beam4": {
+      "BLEU": 46.62,
+      "chrF++": 65.82,
+      "TER": 35.01,
+      "BLEU_signature": "BLEU = 46.62 73.7/53.0/39.5/30.6 (BP = 1.000 ratio = 1.009 hyp_len = 2006 ref_len = 1988)"
+    }
+  },
+  "overall_latency_ms": {
+    "greedy_avg": 206.23,
+    "greedy_p95": 284.73,
+    "beam4_avg": 239.84
+  },
+  "error_analysis_45_auto_counts": {
+    "Untranslated Tokens (OOV)": 32,
+    "Word Order / Syntactic Discrepancies": 7,
+    "Morphological / Prefix Errors": 6
+  }
+}
