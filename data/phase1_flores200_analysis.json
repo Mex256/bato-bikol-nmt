@@ -1,0 +1,39 @@
+{
+  "dialect": "Bato Bikol (Southern Catanduanes Bikol - bcl_South)",
+  "benchmark": "FLORES-200 Tagalog (tgl_Latn)",
+  "corpus_statistics": {
+    "total_sentence_pairs": 1517,
+    "bato_bikol": {
+      "total_tokens": 11873,
+      "unique_types": 2946,
+      "ttr_percent": 24.81,
+      "avg_sentence_length_words": 7.83
+    },
+    "tagalog": {
+      "total_tokens": 11446,
+      "unique_types": 2727,
+      "ttr_percent": 23.82,
+      "avg_sentence_length_words": 7.55
+    },
+    "bikol_vocab_larger_percent": 8.03
+  },
+  "vocabulary_overlap": {
+    "bikol_vs_internal_tagalog": {
+      "shared_types": 1395,
+      "shared_percent": 47.35,
+      "unmatched_types": 1551,
+      "unmatched_percent": 52.65,
+      "jaccard_similarity_percent": 32.61
+    },
+    "bikol_vs_flores200_tagalog": {
+      "reference_sentences": 2009,
+      "reference_tokens": 52343,
+      "reference_unique_types": 9595,
+      "shared_types": 783,
+      "shared_percent": 26.58,
+      "unmatched_types": 2163,
+      "unmatched_percent": 73.42,
+      "jaccard_similarity_percent": 6.66
+    }
+  }
+}

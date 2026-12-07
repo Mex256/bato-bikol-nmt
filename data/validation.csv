@@ -1,0 +1,229 @@
+﻿sentence_id,domain_category,source_tagalog,target_bikol,source_lang,target_lang,split
+TG-BTO-0202,Daily Activities & Common Expressions,Nalulungkot ako.,Namundo ako.,tgl_Latn,bcl_South,validation
+TG-BTO-0063,Everyday Conversation & Greetings,Uuwi na ako.,Maparibod na ako.,tgl_Latn,bcl_South,validation
+TG-BTO-0234,"Family, Friends & Relationships",Nag-aaway minsan ang magkakapatid pero nagkakabati rin agad.,Ga iliwal minsan ang magtulugang pero ga balati man dagos.,tgl_Latn,bcl_South,validation
+TG-BTO-0211,Daily Activities & Common Expressions,Nawalan kami ng kuryente.,Nawalan kami ning kuryente.,tgl_Latn,bcl_South,validation
+TG-BTO-0837,"School, Education & Learning",Walang pasok bukas dahil sa masamang panahon.,Daeng laog saaga dahil sa kalain na panahon.,tgl_Latn,bcl_South,validation
+TG-BTO-1083,"Emotions, Thoughts & Opinions",Nag-aalala ako dahil hindi pa siya nakakauwi.,Gaalala ako ta dae pa siya nakaparibod.,tgl_Latn,bcl_South,validation
+TG-BTO-0022,Everyday Conversation & Greetings,Sino ang kasama mo?,Sisay ang kaibahan mo?,tgl_Latn,bcl_South,validation
+TG-BTO-0295,"Family, Friends & Relationships",Huwag mong kalimutang kamustahin ang mga kaibigan mo.,Dae mo lingwan na kamustahon ang mga barkada mo.,tgl_Latn,bcl_South,validation
+TG-BTO-0163,Daily Activities & Common Expressions,Pakibukas ang bintana.,Pakibukas anf bintana.,tgl_Latn,bcl_South,validation
+TG-BTO-0810,"Work, Livelihood & Business","Kahit maliit ang kita, basta marangal ang trabaho.","Maski masakit ang kita, basta malinas ang trabaho.",tgl_Latn,bcl_South,validation
+TG-BTO-0722,"Health, Body & Medical Care",Iwasan ang paninigarilyo at labis na pag-inom ng alak.,Iwasan ang pagsisigarilyo buda labis na pag-inom ning alak.,tgl_Latn,bcl_South,validation
+TG-BTO-1129,"Emotions, Thoughts & Opinions",Gusto kong mapag-isa muna para makapag-isip nang malinaw.,Gusto kong mag solo nguna ngani maka isip akong malinaw.,tgl_Latn,bcl_South,validation
+TG-BTO-0591,"Travel, Directions & Transportation",Maganda ang tanawin habang bumibiyahe sa probinsya.,Magayon ang tanawon habang gabiyahe sa probinsya.,tgl_Latn,bcl_South,validation
+TG-BTO-0678,"Health, Body & Medical Care",Kailan daw siya puwedeng makalabas ng ospital?,Saarin daa siya puwedeng makaluwas ning ospital?,tgl_Latn,bcl_South,validation
+TG-BTO-1136,"Emotions, Thoughts & Opinions",Ang mahalaga ay marunong kang tumanggap ng pagkakamali.,Dapat kita makanuod ning pagkaka sala nita.,tgl_Latn,bcl_South,validation
+TG-BTO-0871,"School, Education & Learning",Bura na natin ang mga nakasulat sa pisara.,Burahon na nato ang mga nakasurat sa pisara.,tgl_Latn,bcl_South,validation
+TG-BTO-0076,Everyday Conversation & Greetings,"Oo, maaga akong nagising.","Iyo, agap ako nagimata.",tgl_Latn,bcl_South,validation
+TG-BTO-1264,"Community, Culture & Celebrations",May banda ng musiko na naglilibot sa buong barangay.,Igwang banda ning musiko ang galibot sa buong barangay.,tgl_Latn,bcl_South,validation
+TG-BTO-0032,Everyday Conversation & Greetings,Siguro.,Iyo ata.,tgl_Latn,bcl_South,validation
+TG-BTO-0347,"Food, Cooking & Dining",Hinaan mo ang apoy para hindi masunog ang niluluto.,Hinaan mo su kalayo para dae matutong su yaluto.,tgl_Latn,bcl_South,validation
+TG-BTO-1015,"Weather, Nature & Disasters",Tahimik ang lawa tuwing madaling araw.,Tuninong ang lawa kada madaling araw.,tgl_Latn,bcl_South,validation
+TG-BTO-1386,"Emergency, Safety & Law",May nalulunod sa malalim na bahagi ng ilog!,Igwang nabubutod sa halalom na parte ning salog!,tgl_Latn,bcl_South,validation
+TG-BTO-0481,"Shopping, Market & Money",Magdedeposito ako ng pera sa bangko mamayang umaga.,Madeposito ako ning imo sa bangko aban-aban na aga.,tgl_Latn,bcl_South,validation
+TG-BTO-1113,"Emotions, Thoughts & Opinions","Sigurado na ako sa desisyon ko, hindi na magbabago ang isip ko.","Sigurado na ako sa desisyon ko, dae na mabago ang sa akong isip.",tgl_Latn,bcl_South,validation
+TG-BTO-1196,"Time, Dates & Planning",Dumating ka sa tamang oras bukas.,Nakaabot ka ning tamang pagabot saaga.,tgl_Latn,bcl_South,validation
+TG-BTO-1335,"Community, Culture & Celebrations",Binigyang-parangal ang mga natatanging guro at manggagawa.,Tinaw'ang ning parangal ang mga mauulag na maesro buda trabahador.,tgl_Latn,bcl_South,validation
+TG-BTO-0688,"Health, Body & Medical Care",Ingatan mo ang sarili mo at huwag magbuhat ng mabigat.,Ingatan mo ang sadili mo buda di ka magbuhat ning magabat.,tgl_Latn,bcl_South,validation
+TG-BTO-0465,"Shopping, Market & Money",Mali ang kulay ng item na ipinadala ng seller.,Mali ang kulay ning item na ipinadala ning seller.,tgl_Latn,bcl_South,validation
+TG-BTO-0330,"Food, Cooking & Dining",Magluto tayo ng adobong manok mamayang gabi.,Magluto kita ning adobong manok aban-aban na banggi.,tgl_Latn,bcl_South,validation
+TG-BTO-1237,"Time, Dates & Planning","Balang araw, makakapagpatayo rin kami ng sariling bahay.","Makakapa tindog man kami ning sadiring halong, ning sarong aldaw.",tgl_Latn,bcl_South,validation
+TG-BTO-1012,"Weather, Nature & Disasters",Napakaliwanag ng bilog na buwan ngayong gabi.,Kaniliwanag ang bilog ning bulan ngunyan na banggi.,tgl_Latn,bcl_South,validation
+TG-BTO-1011,"Weather, Nature & Disasters",Kulay kahel ang langit habang papalubog ang araw.,Kulay kahel ang langit habang palubog ang aldaw.,tgl_Latn,bcl_South,validation
+TG-BTO-1159,"Emotions, Thoughts & Opinions",Hindi ka nag-iisa sa laban na ito.,Dae ka gasolo sa laban na to.,tgl_Latn,bcl_South,validation
+TG-BTO-0616,"Travel, Directions & Transportation",Saan po ang paradahan ng mga tricycle dito?,Sain po ang paradahan ning mga tricycle digdi?,tgl_Latn,bcl_South,validation
+TG-BTO-0511,"Shopping, Market & Money",Nakuha na ni Nanay ang perang ipinadala ko.,Nakuha na ni Nanay su imo na pindala ko.,tgl_Latn,bcl_South,validation
+TG-BTO-0943,"Home, Chores & Household Repairs",Paki-ayos ng mga tsinelas sa may pintuan.,Paki-ayos ning mga tsinelas sa may pintuan.,tgl_Latn,bcl_South,validation
+TG-BTO-0881,"Home, Chores & Household Repairs","Puno na ang basurahan sa kusina, palitan mo ang supot.","Puno na ang basurahan sa kusina, palitan na su supot.",tgl_Latn,bcl_South,validation
+TG-BTO-0412,"Food, Cooking & Dining",May ubas at mansanas pa sa basket.,Igwa pang ubas buda mansanas sa basket.,tgl_Latn,bcl_South,validation
+TG-BTO-0388,"Food, Cooking & Dining",Malinamnam ang sabaw ng bulalo.,Malinamnam ang sabaw ning bulalo.,tgl_Latn,bcl_South,validation
+TG-BTO-1505,"Hobbies, Sports & Leisure",May talento talaga siya sa musika at sining.,Igwa talag siyang talent sa pag sayaw buda pag kanta.,tgl_Latn,bcl_South,validation
+TG-BTO-0464,"Shopping, Market & Money",Cash on delivery ang pinili kong paraan ng pagbabayad.,Cash on delivery ang pinili kong paagi ning pagbayad.,tgl_Latn,bcl_South,validation
+TG-BTO-1379,"Emergency, Safety & Law",Laging isuot ang seatbelt kapag nakasakay sa kotse.,Pirmi magsulot ning seatbelt pag nakasay sa kotse.,tgl_Latn,bcl_South,validation
+TG-BTO-0468,"Shopping, Market & Money",Kailangan kong mag-ipon ng pera para sa emergency.,Kaipohan kong mag-ipon ning imo para sa emergency.,tgl_Latn,bcl_South,validation
+TG-BTO-0008,Everyday Conversation & Greetings,Ikinagagalak kitang makilala.,Naogma akong nabisto taka.,tgl_Latn,bcl_South,validation
+TG-BTO-1168,"Emotions, Thoughts & Opinions",Gagawin ko ang lahat para matupad ang pangarap na iyon.,Gigibuhon ko gabos para matupad ang pangarap na yung.,tgl_Latn,bcl_South,validation
+TG-BTO-0770,"Work, Livelihood & Business",Mahalaga ang tiwala ng kliyente sa pagpapalago ng negosyo.,Mahalaga ang tiwala ning kliyente sa pagpalago ning negosyo.,tgl_Latn,bcl_South,validation
+TG-BTO-1222,"Time, Dates & Planning",Nakansela ang lakad namin dahil may biglaang gawain.,Nakansela ang lakaw nita sa mga biglang gibohon.,tgl_Latn,bcl_South,validation
+TG-BTO-1320,"Community, Culture & Celebrations",Nagpapasalamat kami sa Diyos sa lahat ng biyayang tinatanggap.,Gapasalamat kmi sa mahal na diyos sa gabos na biyaya na samong natanggap.,tgl_Latn,bcl_South,validation
+TG-BTO-1424,"Emergency, Safety & Law",Bantayan nang mabuti ang bag mo habang nasa loob ng bus.,Bantayan ning maayos ang bag pag asa laog ning bus.,tgl_Latn,bcl_South,validation
+TG-BTO-0407,"Food, Cooking & Dining",Mahilig siya sa mga matatamis na panghimagas.,Mahilig siya sa mga matatamis na panghimagas.,tgl_Latn,bcl_South,validation
+TG-BTO-0908,"Home, Chores & Household Repairs",Bagong linis ang banyo kaya mabango at makintab.,Bagong linig ang banyo kaya mahamot buda makintab.,tgl_Latn,bcl_South,validation
+TG-BTO-1455,"Hobbies, Sports & Leisure",Anong magandang serye ang pinapanood mo ngayon?,Anong magayon na serye ang yapanood mo ngunyan?,tgl_Latn,bcl_South,validation
+TG-BTO-0975,"Home, Chores & Household Repairs","Tapos na lahat ng gawaing-bahay, puwede na tayong magpahinga.","Tapos na gabos na gibohon, puwede na magpahingalo.",tgl_Latn,bcl_South,validation
+TG-BTO-0258,"Family, Friends & Relationships",Patawarin mo sana ako sa nasabi ko kanina.,Patawadon mo sana ako sa tinalam ko kasubago.,tgl_Latn,bcl_South,validation
+TG-BTO-1190,"Time, Dates & Planning",Sa susunod na buwan na ang kaarawan ko.,Sa masunod na bulan ang saakong birthday.,tgl_Latn,bcl_South,validation
+TG-BTO-0177,Daily Activities & Common Expressions,Gusto kong magpahinga sandali.,Gusto ko magpahingalo ning diit na oras.,tgl_Latn,bcl_South,validation
+TG-BTO-1295,"Community, Culture & Celebrations",Nagkaroon ng feeding program para sa mga bata sa purok.,Nagkaigwa ning feeding program para sa mga aki kada purok.,tgl_Latn,bcl_South,validation
+TG-BTO-0494,"Shopping, Market & Money",Pakihawakan muna itong mga supot sandali.,Pakikapotan muna ining mga supot sandali.,tgl_Latn,bcl_South,validation
+TG-BTO-0754,"Work, Livelihood & Business",Maraming huling isda ang tatay niya ngayon.,Dakol ang nadakop na sila ni Tatay ngunyan.,tgl_Latn,bcl_South,validation
+TG-BTO-0706,"Health, Body & Medical Care",Walang ganang kumain ang pasyente ngayong umaga.,Daeng ganang magkaon ang pasyente ngunyan na aga.,tgl_Latn,bcl_South,validation
+TG-BTO-0972,"Home, Chores & Household Repairs",Bawat isa sa bahay ay may nakatokang gawain.,Kada saro sa halong igwang nakatokang gibohon.,tgl_Latn,bcl_South,validation
+TG-BTO-1324,"Community, Culture & Celebrations",Malaking bagay ang pagtutulungan ng bawat miyembro ng barangay.,Dakulang bagay ang pagtuluwangan ning lambang saro ning barangay.,tgl_Latn,bcl_South,validation
+TG-BTO-0854,"School, Education & Learning",Huwag mong kalimutang isuot ang iyong school ID.,Dae mo lingwan isulot ang saimong school ID.,tgl_Latn,bcl_South,validation
+TG-BTO-1423,"Emergency, Safety & Law",I-lock nang mabuti ang bisikleta at motorsiklo sa paradahan.,I-lock ning maayos ang bisikleta pati motor sa paradahan.,tgl_Latn,bcl_South,validation
+TG-BTO-0131,Daily Activities & Common Expressions,Maaga akong gumising kanina.,Agap ako nagimata kasubago.,tgl_Latn,bcl_South,validation
+TG-BTO-0066,Everyday Conversation & Greetings,"Oo, kumain na ako.","Oho, nagkaon na kao.",tgl_Latn,bcl_South,validation
+TG-BTO-1437,"Hobbies, Sports & Leisure",Nanalo ang team namin sa laro kanina.,Nang gana ang team namo sa kawat kasubgo.,tgl_Latn,bcl_South,validation
+TG-BTO-1143,"Emotions, Thoughts & Opinions","Nakakahiya ang nangyari kanina, gusto ko nang umuwi.","Nakasupog ang nangyari kabago, gusto ko na magparibod.",tgl_Latn,bcl_South,validation
+TG-BTO-0847,"School, Education & Learning",Hatiin natin nang pantay ang mga gawain sa proyekto.,Bangaon nato ning pantay ang mga gibohon sa proyekto.,tgl_Latn,bcl_South,validation
+TG-BTO-1184,"Time, Dates & Planning",Sa Martes pa ang lakad namin sa bayan.,Sa martes pa ang lakaw namo sa bayan.,tgl_Latn,bcl_South,validation
+TG-BTO-0014,Everyday Conversation & Greetings,Magtira kayo ng pagkain.,Maghubon kamo ni kaunon.,tgl_Latn,bcl_South,validation
+TG-BTO-0248,"Family, Friends & Relationships",Dadalawin namin ang lolo ko ngayong katapusan ng linggo.,Bibisitahon mi ang lolo ko ngunyang kataposan ning semana.,tgl_Latn,bcl_South,validation
+TG-BTO-1260,"Time, Dates & Planning",Sabihin mo sa akin kapag handa ka nang umalis.,Sabihon mo saako pag handa ka na maghari.,tgl_Latn,bcl_South,validation
+TG-BTO-1161,"Emotions, Thoughts & Opinions",Huwag kang matakot sumubok ng mga bagong bagay.,Dae ka matakot mag try ning mga bagong bagay.,tgl_Latn,bcl_South,validation
+TG-BTO-0453,"Shopping, Market & Money",Naka-sale ngayon ang mga gamit sa mall.,Naka-sale ngunyan ang mga gamit sa mall.,tgl_Latn,bcl_South,validation
+TG-BTO-0171,Daily Activities & Common Expressions,Nagbabasa ako ng libro.,Ga basa ako ning libro.,tgl_Latn,bcl_South,validation
+TG-BTO-0232,"Family, Friends & Relationships",Nagpunta kami sa bahay ng tita ko kahapon.,Nagpunta kami sa halong ning tita ko kasu udma.,tgl_Latn,bcl_South,validation
+TG-BTO-0512,"Shopping, Market & Money",Itago mo ang resibo bilang katibayan ng bayad.,Itago mo ang resibo bilang proweba ning bayad.,tgl_Latn,bcl_South,validation
+TG-BTO-0436,"Shopping, Market & Money",May dala po akong sariling eco-bag.,May dala po akong sadiling eco-bag.,tgl_Latn,bcl_South,validation
+TG-BTO-1164,"Emotions, Thoughts & Opinions",Naniniwala akong magiging maayos din ang lahat sa huli.,Gatubod ako na magiging maayos ang gabos sa huli.,tgl_Latn,bcl_South,validation
+TG-BTO-0243,"Family, Friends & Relationships",Magkakasama kaming lumaki sa iisang barangay.,Magka iribahan kami mag dakula sa sarong halong.,tgl_Latn,bcl_South,validation
+TG-BTO-1428,"Emergency, Safety & Law",Bumalik ka agad bago gumabi.,Magbalik ka lang agad bago magbanggi.,tgl_Latn,bcl_South,validation
+TG-BTO-0115,Everyday Conversation & Greetings,Medyo malayo pa ako.,Medyo halayo pa ako.,tgl_Latn,bcl_South,validation
+TG-BTO-1265,"Community, Culture & Celebrations",Gaganapin ang koronasyon at sayawan sa plaza mamayang gabi.,Gaganapun ang koronasyon pati sayawan sa plaza aban-aban na banggi.,tgl_Latn,bcl_South,validation
+TG-BTO-0574,"Travel, Directions & Transportation",Bawal magparada sa tapat ng gate.,Bawal magparada sa tampad ning gate.,tgl_Latn,bcl_South,validation
+TG-BTO-0919,"Home, Chores & Household Repairs",Maraming langgam sa mesa dahil sa natapong asukal.,Kadakol ning amunggod sa lamesa dahil sa na-ulang asukal.,tgl_Latn,bcl_South,validation
+TG-BTO-0092,Everyday Conversation & Greetings,Medyo abala ako ngayon.,Medyo may abala ako ngunyan.,tgl_Latn,bcl_South,validation
+TG-BTO-0646,"Health, Body & Medical Care",May reseta na po ba kayo mula sa doktor?,May reseta na tabi kamo hari sa doktor?,tgl_Latn,bcl_South,validation
+TG-BTO-0892,"Home, Chores & Household Repairs",Sira na ang saksakan sa tabi ng kama.,Uyag na ang saksakan sa kataning ning kama.,tgl_Latn,bcl_South,validation
+TG-BTO-0811,"Work, Livelihood & Business",Ang sipag at tiyaga ang susi sa tagumpay.,Ang pag pursige buda sakripisyo ang susi sa gana.,tgl_Latn,bcl_South,validation
+TG-BTO-0036,Everyday Conversation & Greetings,Walang problema sakin.,Daeng problema saako.,tgl_Latn,bcl_South,validation
+TG-BTO-1039,"Weather, Nature & Disasters",Malamig sa tuktok ng burol dahil malakas ang hangin.,Malipot sa tuktok ning bundok pano makusog ang hangin.,tgl_Latn,bcl_South,validation
+TG-BTO-0578,"Travel, Directions & Transportation",Tumingin muna sa kaliwa at kanan bago tumawid ng kalsada.,Mag hiling ka muna sa kaliwa buda kanan bago ka mag baltas ning kalsada.,tgl_Latn,bcl_South,validation
+TG-BTO-0834,"School, Education & Learning",Nagbabasa ako ng mga artikulo para sa aming pananaliksik.,Gabasa ako ning mga artikulo para sa among pananaliksik.,tgl_Latn,bcl_South,validation
+TG-BTO-0507,"Shopping, Market & Money",Binilang niya nang mabuti ang kinita niya sa maghapon.,Binilang niya ning tultol ang kinita niya sa maghapon.,tgl_Latn,bcl_South,validation
+TG-BTO-0730,"Work, Livelihood & Business",Maganda ang samahan naming magkakatrabaho.,Magayun ang ibahan namong magkakatrabaho.,tgl_Latn,bcl_South,validation
+TG-BTO-0165,Daily Activities & Common Expressions,Madilim na sa labas.,Madulom na sa luwas.,tgl_Latn,bcl_South,validation
+TG-BTO-1350,"Emergency, Safety & Law","May sunog sa kabilang kanto, tumawag ng bumbero!","Igwang sulo sa kaibong na kanto, mag apod ning bumbero!",tgl_Latn,bcl_South,validation
+TG-BTO-1459,"Hobbies, Sports & Leisure",Natapos ko nang basahin ang librong hiniram ko sa iyo.,Natapos ko na basahon ang librong sinubri ko saimo.,tgl_Latn,bcl_South,validation
+TG-BTO-0660,"Health, Body & Medical Care","May pantal-pantal sa braso niya, baka allergy iyan.","May panal-pantal sa braso niya, baad allergy ang.",tgl_Latn,bcl_South,validation
+TG-BTO-0218,Daily Activities & Common Expressions,Tapos na ang mga gawain ko.,Tapos na ang mga gibohon ko.,tgl_Latn,bcl_South,validation
+TG-BTO-0070,Everyday Conversation & Greetings,Oo naman magtanong ka.,"Oho naman, maghapot ka lang.",tgl_Latn,bcl_South,validation
+TG-BTO-0888,"Home, Chores & Household Repairs",Napundi ang bumbilya sa may kusina.,Napundi ang bumbilya sa may kusina.,tgl_Latn,bcl_South,validation
+TG-BTO-1364,"Emergency, Safety & Law",Laging i-lock ang pinto at bintana bago umalis ng bahay.,Pirming ikandado ang pinto buda bintana bago maghari.,tgl_Latn,bcl_South,validation
+TG-BTO-0626,"Health, Body & Medical Care","Nilalagnat ka yata, ang init ng noo mo.","Yakalintura ka yata, ang init ning angog mo.",tgl_Latn,bcl_South,validation
+TG-BTO-0795,"Work, Livelihood & Business",Natanggap ko na ang email mo kaninang umaga.,Nakuha ko na ang email mo kabagong aga.,tgl_Latn,bcl_South,validation
+TG-BTO-1176,"Time, Dates & Planning",Anong oras na ba sa relo mo?,Anong oras na sa relo mo?,tgl_Latn,bcl_South,validation
+TG-BTO-0981,"Weather, Nature & Disasters",Walang tigil ang pag-ulan mula pa kagabi.,"Dae ning tunong ang pag ulan, puon pa kasubanggi.",tgl_Latn,bcl_South,validation
+TG-BTO-0483,"Shopping, Market & Money",Ingatan mo ang pitaka mo kapag nasa mataong lugar ka.,Ingatan mo ang pitaka mo pag asa matawong lugar ka.,tgl_Latn,bcl_South,validation
+TG-BTO-0366,"Food, Cooking & Dining",Bumili ako ng kakanin tulad ng puto at kutsinta.,Nagbakal ako ning kakanin alog ning puto buda kutsinta.,tgl_Latn,bcl_South,validation
+TG-BTO-0322,"Family, Friends & Relationships",Maging tapat ka palagi sa mga taong nagmamahal sa iyo.,Maging tapat ka pirmi sa mga tawo na namuot saimo.,tgl_Latn,bcl_South,validation
+TG-BTO-1021,"Weather, Nature & Disasters",Masarap uminom ng sariwang sabaw ng buko kapag mainit.,Masilam mag inom ning bagong buko pag mainiton.,tgl_Latn,bcl_South,validation
+TG-BTO-0709,"Health, Body & Medical Care",Nahimatay siya dahil sa sobrang init ng araw.,Nahimatay siya dahil sa sobrang init ning araw.,tgl_Latn,bcl_South,validation
+TG-BTO-0676,"Health, Body & Medical Care",Bumisita kami sa ospital para dalawin si Lolo.,Nagbisita kami sa ospital para dalawon si Lolo.,tgl_Latn,bcl_South,validation
+TG-BTO-1108,"Emotions, Thoughts & Opinions","Magandang ideya iyan, subukan natin!","Magayon na plano 'yan, pulbaran ta!",tgl_Latn,bcl_South,validation
+TG-BTO-0363,"Food, Cooking & Dining",Nagcrave ako ng Bicol Express na sobrang anghang.,Gacrave ako ning Bicol Express na sobrang halat.,tgl_Latn,bcl_South,validation
+TG-BTO-0016,Everyday Conversation & Greetings,May kanin pa ba tayo.,May maluto pa ba kita.,tgl_Latn,bcl_South,validation
+TG-BTO-0459,"Shopping, Market & Money",Sarado na ang sari-sari store sa kanto.,Sarado na ang sari-sari store sa kanto.,tgl_Latn,bcl_South,validation
+TG-BTO-0052,Everyday Conversation & Greetings,Puwede bang tumawad.,Baka puwede lamaang tawadan.,tgl_Latn,bcl_South,validation
+TG-BTO-0441,"Shopping, Market & Money",Magpapapalit muna ako ng barya sa kabilang tindahan.,Mapapalit muna ako ning barya sa kabilang tindahan.,tgl_Latn,bcl_South,validation
+TG-BTO-1248,"Time, Dates & Planning",Mabuti nang handa kaysa magmadali sa huling minuto.,Mayad na ang handa kaysa magmadari sa hulng minuto.,tgl_Latn,bcl_South,validation
+TG-BTO-1002,"Weather, Nature & Disasters",May babala ng pagguho ng lupa sa kabundukan.,Igwa ning babala ning pagguho ning lupa buda bukid.,tgl_Latn,bcl_South,validation
+TG-BTO-1493,"Hobbies, Sports & Leisure",Naglalakad-lakad ako kasama ang alaga kong aso tuwing hapon.,Gapalakaw ako kaibahan yung ayam na kada hapon.,tgl_Latn,bcl_South,validation
+TG-BTO-0178,Daily Activities & Common Expressions,Pagod na pagod ako ngayon.,Kapinagal ko ngunyan.,tgl_Latn,bcl_South,validation
+TG-BTO-1060,"Weather, Nature & Disasters",Nakakaginhawa ang malamig na hangin sa ilalim ng puno.,Nakaginhawa ang malipot na hangin sa ilalom ning puno.,tgl_Latn,bcl_South,validation
+TG-BTO-1359,"Emergency, Safety & Law",Ano ang emergency hotline number ng ating bayan?,Anong emergency hotline number kang satong banwa?,tgl_Latn,bcl_South,validation
+TG-BTO-0821,"Work, Livelihood & Business",Nag-resign siya dahil nakahanap siya ng mas magandang oportunidad.,Nag-resign siya ta nakahanap siya ning mas magayon na opurtunidad.,tgl_Latn,bcl_South,validation
+TG-BTO-0732,"Work, Livelihood & Business",May job interview ako sa Miyerkules ng umaga.,May job interview ako sa miyerkules ning aga.,tgl_Latn,bcl_South,validation
+TG-BTO-0317,"Family, Friends & Relationships","Huwag kang magselos, wala namang ibig sabihin iyon.","Dae ka magselos, dae man ning ibigsabihon ito.",tgl_Latn,bcl_South,validation
+TG-BTO-0719,"Health, Body & Medical Care",Gumaan ang pakiramdam ko matapos makatulog nang mahaba.,Nagian ang pangmati ko pakatapos magkatulog ning halaba.,tgl_Latn,bcl_South,validation
+TG-BTO-1004,"Weather, Nature & Disasters",Naglabas ng abo ang bulkan kaya kailangan ng mask.,Nagluwas ning abo ang bulkan kaya kaipohan mag mask.,tgl_Latn,bcl_South,validation
+TG-BTO-0628,"Health, Body & Medical Care",May ubo at sipon ako dahil naulanan ako kahapon.,Igwa akong abo buda sipon ta naulanan ako kasuhapon.,tgl_Latn,bcl_South,validation
+TG-BTO-0686,"Health, Body & Medical Care","Buntis na ang kapatid ko, tatlong buwan na.","Bados na ang tugang ko, tulong bulan na.",tgl_Latn,bcl_South,validation
+TG-BTO-0985,"Weather, Nature & Disasters",Nasa Signal Number Two na ang ating lalawigan.,Signal number two na ang sa atong lalawigan.,tgl_Latn,bcl_South,validation
+TG-BTO-0538,"Travel, Directions & Transportation",Malayo pa ba ang lalakarin mula sa kanto?,Halayo pa ba ang ilakaw puon sa kanto?,tgl_Latn,bcl_South,validation
+TG-BTO-1346,"Community, Culture & Celebrations",Nawa'y laging puno ng kasiyahan ang inyong tahanan.,Pirmi sanang pano ning kaugmahan ang inyong yaistaran.,tgl_Latn,bcl_South,validation
+TG-BTO-0738,"Work, Livelihood & Business",Mahirap magtrabaho nang panggabi pero nasasanay na rin.,Masakit magtrabaho ning pangbanggi pero nasanay mana.,tgl_Latn,bcl_South,validation
+TG-BTO-0280,"Family, Friends & Relationships",Kilala halos lahat ng tao rito sa aming purok.,Midbid ning halos gabos na tawo uya purok.,tgl_Latn,bcl_South,validation
+TG-BTO-1366,"Emergency, Safety & Law",Mag-ingat ka sa paglalakad nang mag-isa sa gabi.,Mag ingat maglakaw ning solo pag banggi.,tgl_Latn,bcl_South,validation
+TG-BTO-1475,"Hobbies, Sports & Leisure",Huwag magpuyat sa kakalaro ng video games.,Dae magpapuyat kakawat ning video games.,tgl_Latn,bcl_South,validation
+TG-BTO-1157,"Emotions, Thoughts & Opinions",Bahagi ng buhay ang pagbabago.,Parte ning buhay ang pagbabag-o.,tgl_Latn,bcl_South,validation
+TG-BTO-0413,"Food, Cooking & Dining",Balatan mo ang saging bago ibigay sa bata.,Balatan mo su batag bago itao sa aki.,tgl_Latn,bcl_South,validation
+TG-BTO-0838,"School, Education & Learning",Sinuspinde ng mayor ang klase sa lahat ng antas.,Tig suspinde ning mayor ang klase sa gabos na antas.,tgl_Latn,bcl_South,validation
+TG-BTO-0900,"Home, Chores & Household Repairs",Hindi pa tuyo ang mga pantalon dahil makulimlim ang araw.,Dae pa tuyo ang mga pantalon ko ta madampog pa ang aldaw.,tgl_Latn,bcl_South,validation
+TG-BTO-0532,"Travel, Directions & Transportation",Pakiabot po ng bayad kay kuya drayber.,Pakiabot po ning bayad kay kuya drayber.,tgl_Latn,bcl_South,validation
+TG-BTO-1116,"Emotions, Thoughts & Opinions",Nagkamali ako ng akala tungkol sa kanya.,Nagkamali ako ning paghuna sa kiya.,tgl_Latn,bcl_South,validation
+TG-BTO-1092,"Emotions, Thoughts & Opinions",Nagsisisi ako sa desisyong ginawa ko noon.,Gasisi ako sa desisyon na ginibo ko dati.,tgl_Latn,bcl_South,validation
+TG-BTO-0309,"Family, Friends & Relationships",Nagkuwento si Lolo tungkol sa buhay nila noong araw.,Nagistorya si Lolo manungod sa buhay ninda kaidtong aldaw.,tgl_Latn,bcl_South,validation
+TG-BTO-0060,Everyday Conversation & Greetings,Saan mo nabili yan.,Sain mo yan nabakal.,tgl_Latn,bcl_South,validation
+TG-BTO-0112,Everyday Conversation & Greetings,Hihintayin kita rito.,Halaton taka uya.,tgl_Latn,bcl_South,validation
+TG-BTO-1326,"Community, Culture & Celebrations",Laging bukas-palad ang mga tao dito kapag may nangangailangan.,Pirming bukas kamot ang mga tawo uya basta igwang nangaipo.,tgl_Latn,bcl_South,validation
+TG-BTO-1201,"Time, Dates & Planning",Mga isang oras pa siguro bago matapos ito.,Mga sarong oras pa huba bago matapos ini.,tgl_Latn,bcl_South,validation
+TG-BTO-1209,"Time, Dates & Planning",Kamakalawa pa nagpadala ng sulat ang munisipyo.,Kasu sarong aldaw pa nagpadala ning surat ang munisipyo.,tgl_Latn,bcl_South,validation
+TG-BTO-0808,"Work, Livelihood & Business",Nagpaplano siyang magbukas ng maliit na taniman pagkatapos magretiro.,Gaplano siyang magbukas ning saday na masitasan pakatapos mag retiro.,tgl_Latn,bcl_South,validation
+TG-BTO-1061,"Weather, Nature & Disasters",Nagliliyab ang damuhan sa bundok dahil sa sobrang tuyo ng panahon.,Naglalaad ang damuhan sa bundok dahil sa sobrang init ning panahon.,tgl_Latn,bcl_South,validation
+TG-BTO-0832,"School, Education & Learning",Malapit na ang defense ng pananaliksik namin.,Halani na ang defense namo.,tgl_Latn,bcl_South,validation
+TG-BTO-0257,"Family, Friends & Relationships","Huwag kang magtampo, hindi ko sinasadya iyon.","Dae ka mag kulog ning buot, dae ko man ito sinadya.",tgl_Latn,bcl_South,validation
+TG-BTO-1453,"Hobbies, Sports & Leisure",Nanood kami ng bagong pelikula sa sinehan kahapon.,Nanood kami ning bagong pelikula sa sinehan.,tgl_Latn,bcl_South,validation
+TG-BTO-1284,"Community, Culture & Celebrations",Kinuha akong ninong sa binyag sa susunod na buwan.,Pigkua akong ninong sa bunyag sa masunod na bulan.,tgl_Latn,bcl_South,validation
+TG-BTO-0224,"Family, Friends & Relationships",Malaki ang aming pamilya.,Dakula ang samong pamilya.,tgl_Latn,bcl_South,validation
+TG-BTO-0167,Daily Activities & Common Expressions,Magdala ka ng payong.,Mag-dala ka ning payong.,tgl_Latn,bcl_South,validation
+TG-BTO-0620,"Travel, Directions & Transportation",Magkape muna tayo habang naghihintay ng biyahe.,Magkape muna kita habang gahalat ning biyahe.,tgl_Latn,bcl_South,validation
+TG-BTO-1283,"Community, Culture & Celebrations",Dumalo kami sa binyag ng anak ng kaibigan ko.,Nagpunta kami sa bunyag sa aki ning barkada ko.,tgl_Latn,bcl_South,validation
+TG-BTO-1177,"Time, Dates & Planning",Alas siyete y medya na ng umaga.,Alas siyete na ning aga.,tgl_Latn,bcl_South,validation
+TG-BTO-1071,"Weather, Nature & Disasters",Sumikat na muli ang araw pagkatapos ng mahabang ulan.,Nagsikat na utro ang aldaw pagkatapos ning halawig na ulan.,tgl_Latn,bcl_South,validation
+TG-BTO-1001,"Weather, Nature & Disasters",Mag-ingat sa mga posibleng aftershock.,Mag ingat sa posibleng aftershock.,tgl_Latn,bcl_South,validation
+TG-BTO-0814,"Work, Livelihood & Business",Kailangan ng business permit bago magbukas ng tindahan.,Kaipohan ning business permit bago magbukas ning tindahan.,tgl_Latn,bcl_South,validation
+TG-BTO-0965,"Home, Chores & Household Repairs",Nag-iipon kami ng tubig-ulan para pandilig ng halaman.,Gaipon kami ning tubig ullan para pang baribhi ning mga masitas.,tgl_Latn,bcl_South,validation
+TG-BTO-1057,"Weather, Nature & Disasters",Mabilis magbago ang lagay ng panahon nitong mga nakaraang araw.,Makaskas magbago ang kamugtakan ning panahon ngunyang mga nakaaging aldaw.,tgl_Latn,bcl_South,validation
+TG-BTO-0540,"Travel, Directions & Transportation",Dumiretso ka lang sa daang ito.,Mag diretsyo kalang sa agihan naini.,tgl_Latn,bcl_South,validation
+TG-BTO-0782,"Work, Livelihood & Business",Huwag kang matakot magtanong kung hindi ka sigurado sa gagawin.,Dae ka matakot maghapot kung dae ka man sigurado sa gibohon.,tgl_Latn,bcl_South,validation
+TG-BTO-1300,"Community, Culture & Celebrations",Kilala ang mga Pilipino sa mainit na pagtanggap sa mga bisita.,Midbid ang mga pilipino sa mainit na pag'ako kung igwa bisita.,tgl_Latn,bcl_South,validation
+TG-BTO-0747,"Work, Livelihood & Business",Malakas ang negosyo nila dahil maayos ang serbisyo.,Makusog ang negosyo ninda ta malinas ang saindang serbisyo.,tgl_Latn,bcl_South,validation
+TG-BTO-0416,"Food, Cooking & Dining",Lagyan mo ng luya ang tinola para mawala ang lansa.,Laagan mo ning luya ang tinola para mawala ang lansa.,tgl_Latn,bcl_South,validation
+TG-BTO-1403,"Emergency, Safety & Law",May gumagalang pekeng pera sa palengke kaya mag-ingat.,Igwang gakalat na pekeng imo sa may palengke kaya maging alerto.,tgl_Latn,bcl_South,validation
+TG-BTO-0399,"Food, Cooking & Dining",Ang daming sangkap ng pancit na ginawa mo.,Kadakol ang sangkap ning pancit na ginibo mo.,tgl_Latn,bcl_South,validation
+TG-BTO-1401,"Emergency, Safety & Law",I-report agad sa awtoridad kung may tangkang panloloko.,I-report agad sa awtoridad kung igwang pangtatangkang panloloko.,tgl_Latn,bcl_South,validation
+TG-BTO-0255,"Family, Friends & Relationships",Matagal na tayong hindi nagkakasama-sama ng buong tropa.,Awat na kitang dae nagkaka-ibahan buong magbabarkada.,tgl_Latn,bcl_South,validation
+TG-BTO-1258,"Time, Dates & Planning",Bukas ng umaga na natin ituloy ang trabaho.,Saaga ta na lang ituloy ang trabaho.,tgl_Latn,bcl_South,validation
+TG-BTO-0621,"Travel, Directions & Transportation",Malapit na tayo sa ating destinasyon.,Halani na kita sa atong destinasyon.,tgl_Latn,bcl_South,validation
+TG-BTO-0410,"Food, Cooking & Dining",Mas nakakatipid kapag nagbabaon ng sariling pagkain.,Mas nakatipid pag gabaon ning sadiling pagkaon.,tgl_Latn,bcl_South,validation
+TG-BTO-1089,"Emotions, Thoughts & Opinions",Nainis ako dahil ang tagal kong naghintay.,Nauyam ako ta ang awat ko naghalat.,tgl_Latn,bcl_South,validation
+TG-BTO-0561,"Travel, Directions & Transportation","Ubos na ang gasolina, magpakarga muna tayo.","Ubos na su gasolina, magpakarga muna kita.",tgl_Latn,bcl_South,validation
+TG-BTO-1406,"Emergency, Safety & Law",Maayos na naresolba ang alitan sa lupon ng barangay.,Maayos na naserloba ang iwal sa lupon ning barangay.,tgl_Latn,bcl_South,validation
+TG-BTO-0556,"Travel, Directions & Transportation",Magdala ka ng gamot para sa biyahe kung nahihilo ka.,Magdala ka ning bulong para sa biyahe kung nalibong ka.,tgl_Latn,bcl_South,validation
+TG-BTO-0297,"Family, Friends & Relationships",Nagulat ako nang makita ko siya pagkatapos ng maraming taon.,Nakalag ako kang nahiling ko siya pakatapos ning pilang taon na daeng hilingan.,tgl_Latn,bcl_South,validation
+TG-BTO-1230,"Time, Dates & Planning",Tuloy ba ang lakad natin mamayang hapon?,Dagos ba ang lakaw nita aban-aban na hapon?,tgl_Latn,bcl_South,validation
+TG-BTO-0942,"Home, Chores & Household Repairs",Labhan mo na ang mga kurtina dahil naninilaw na.,Labahan mo na ang mga kurtina ta ga dilaw na.,tgl_Latn,bcl_South,validation
+TG-BTO-0872,"School, Education & Learning",Pumila nang maayos sa labas bago pumasok sa silid.,Magpila ning maayos sa luwas bago maglaog sa silid.,tgl_Latn,bcl_South,validation
+TG-BTO-0268,"Family, Friends & Relationships",Bagay na bagay silang dalawa.,Bagay na bagay sindang duwa.,tgl_Latn,bcl_South,validation
+TG-BTO-0328,"Food, Cooking & Dining",Anong lulutuin natin para sa tanghalian?,Anong iluto nato para sa tanghalian?,tgl_Latn,bcl_South,validation
+TG-BTO-0153,Daily Activities & Common Expressions,Ano ang ulam natin ngayon?,Ano ang isisila ta ngunyan?,tgl_Latn,bcl_South,validation
+TG-BTO-0065,Everyday Conversation & Greetings,Para akong lalagnatin.,Bagi ako kakalinturahon.,tgl_Latn,bcl_South,validation
+TG-BTO-0615,"Travel, Directions & Transportation",Nawa'y maging maayos at ligtas ang iyong paglalakbay.,Mahing maayos buda ligtas lamang ang saimong pagbiyahe.,tgl_Latn,bcl_South,validation
+TG-BTO-0531,"Travel, Directions & Transportation","Bayad po, isa pong estudyante sa kanto lang.","Bayad tabi, saro pong estudyante sa kanto lang.",tgl_Latn,bcl_South,validation
+TG-BTO-0618,"Travel, Directions & Transportation",May kasabay na po ba kayo sa biyahe?,May kasabay na po ba kamo sa biyahe?,tgl_Latn,bcl_South,validation
+TG-BTO-0137,Daily Activities & Common Expressions,Hinahanap ko ang aking sapatos.,Gi hanap ko ang sapatos ko.,tgl_Latn,bcl_South,validation
+TG-BTO-0987,"Weather, Nature & Disasters",Itali nang mahigpit ang bubong at mga gamit sa labas.,Gakuton ning hugkot ang atop buda mga gamit sa luwas.,tgl_Latn,bcl_South,validation
+TG-BTO-0741,"Work, Livelihood & Business",Pinaghahandaan namin ang presentasyon para sa kliyente.,Yapaghandaan namo ang presentasyon para sa kliyente.,tgl_Latn,bcl_South,validation
+TG-BTO-0229,"Family, Friends & Relationships",Kumusta na sina Nanay at Tatay sa probinsya?,Kamusta na sina Nanay buda Tatay sa probinsya?,tgl_Latn,bcl_South,validation
+TG-BTO-1105,"Emotions, Thoughts & Opinions","Pasensya na, pero iba ang pananaw ko diyan.","Mahagad akong despensa, pero iba ang pagtubod ko sa bagay na 'yan.",tgl_Latn,bcl_South,validation
+TG-BTO-0624,"Health, Body & Medical Care",Hindi maganda ang pakiramdam ko mula pa kaninang umaga.,Bakong magayun su namatian ko puon pa kasubagong aga.,tgl_Latn,bcl_South,validation
+TG-BTO-1512,"Hobbies, Sports & Leisure",Maglaro na lang tayo ng baraha o board games sa sala.,Magkawat na lang ning mga braha o kaya board games sa sala.,tgl_Latn,bcl_South,validation
+TG-BTO-0346,"Food, Cooking & Dining",Igisa muna ang bawang hanggang maging mabango.,Igisa muna ang bawang hanggang maging mahamot.,tgl_Latn,bcl_South,validation
+TG-BTO-1399,"Emergency, Safety & Law",Ingatan ang mga personal na impormasyon para iwas sa panloloko.,Ingatan ang mga perssonal na impormasyon para dae maloko.,tgl_Latn,bcl_South,validation
+TG-BTO-1337,"Community, Culture & Celebrations",Huwag kalimutang batiin si Tatay sa Araw ng mga Ama.,Dae paglingwan bation si ama sa aldaw ning mga ama.,tgl_Latn,bcl_South,validation
+TG-BTO-1487,"Hobbies, Sports & Leisure",Pumasyal kami sa mall para manood ng sine at kumain.,Nag pasyal kami sa mall para manood ning sine pati magkaon.,tgl_Latn,bcl_South,validation
+TG-BTO-0802,"Work, Livelihood & Business",Nakalimutan kong i-lock ang opisina kanina.,Nalingwan kong i-lock ang opisina kasubago.,tgl_Latn,bcl_South,validation
+TG-BTO-1464,"Hobbies, Sports & Leisure",Nag-aalaga si Nanay ng iba't ibang halaman at orkidyas.,Gaalaga si mama ning manlain lain na pananom pati orkidyas.,tgl_Latn,bcl_South,validation
+TG-BTO-0893,"Home, Chores & Household Repairs",Kailangan nating tumawag ng elektrisyan para ligtas.,Kaipohan natong magapod ning elektrisyan para daeng peligro.,tgl_Latn,bcl_South,validation
+TG-BTO-0916,"Home, Chores & Household Repairs",Palitan mo ang inuming tubig ng ating mga alaga.,Palitan mo su inumong tubig ning atong mga alaga.,tgl_Latn,bcl_South,validation
+TG-BTO-1482,"Hobbies, Sports & Leisure",Nagpunta kami sa parke para mag-picnic kasama ang pamilya.,Nagpunta kaming parke para mag picnic kaiba ang pamilya.,tgl_Latn,bcl_South,validation
+TG-BTO-0222,Daily Activities & Common Expressions,Matulog ka nang mahimbing.,Magkatulog ka ning malinas.,tgl_Latn,bcl_South,validation
+TG-BTO-0086,Everyday Conversation & Greetings,Ano ang plano mo ngayon.,Ano ang plano mo ngunyan.,tgl_Latn,bcl_South,validation
+TG-BTO-0649,"Health, Body & Medical Care","Inumin mo ito pagkatapos kumain, tatlong beses sa isang araw.","Inumon mo ini pagkatapos mo magkaon, tulong beses sa sarong aldaw.",tgl_Latn,bcl_South,validation
+TG-BTO-0425,"Food, Cooking & Dining",Bibili ako ng sariwang gatas ng kalabaw sa bayan.,Mabakal ako ning sariwang gatas ning karabaw sa banwaan.,tgl_Latn,bcl_South,validation
+TG-BTO-0592,"Travel, Directions & Transportation",Sariwa ang hangin sa kabundukan.,Sariwa ang hangin sa kabundukan.,tgl_Latn,bcl_South,validation
+TG-BTO-0042,Everyday Conversation & Greetings,Bangon na!,Magbuhat ka na diyan!,tgl_Latn,bcl_South,validation
+TG-BTO-0401,"Food, Cooking & Dining",Gusto mo ba ng tinapay na may palamang keso?,Gusto mo ning tinapay na may palamang keso?,tgl_Latn,bcl_South,validation
+TG-BTO-0203,Daily Activities & Common Expressions,Hindi naging madali ang araw na ito.,Dae naging madari ang aldaw na ini.,tgl_Latn,bcl_South,validation
+TG-BTO-0049,Everyday Conversation & Greetings,Magpahinga ka muna.,Magpahingalo ka na muna.,tgl_Latn,bcl_South,validation
+TG-BTO-1436,"Hobbies, Sports & Leisure",Ang galing niyang mag-shoot ng bola mula sa malayo.,Ang urag niya mag shoot ning bola sa halayo.,tgl_Latn,bcl_South,validation
+TG-BTO-0909,"Home, Chores & Household Repairs",Kuskusin mo ang mga mantsa sa sahig ng banyo.,Kuskuson mo ang mga mantsa sa salog ning banyo.,tgl_Latn,bcl_South,validation
+TG-BTO-0927,"Home, Chores & Household Repairs",Huwag kang maglakad sa bagong lampasong sahig at baka madulas ka.,Dae ka mag lakaw sa bagong lamampasong salog ta baad madulas ka.,tgl_Latn,bcl_South,validation
+TG-BTO-0522,"Shopping, Market & Money",Mura ang mga prutas dito sa tabing-daan.,Mura ang mga prutas uya sa gilid ning dalan.,tgl_Latn,bcl_South,validation
+TG-BTO-0644,"Health, Body & Medical Care",Saan ang pinakamalapit na health center o klinika rito?,Sain ang pinaka halaning health center o klinika uya?,tgl_Latn,bcl_South,validation
+TG-BTO-1509,"Hobbies, Sports & Leisure",Gusto kong mapuntahan ang iba't ibang magagandang lugar sa Pilipinas.,Gusto ko mapuntana ang mga lain lain na magagayon na lugar sa Pilipinas.,tgl_Latn,bcl_South,validation
+TG-BTO-1261,"Technology, Phone & Social Media",Nakita mo na ba ang mensaheng ipinadala ko sa Messenger?,Nahiling mo yung chat ko sa messenger?,tgl_Latn,bcl_South,validation

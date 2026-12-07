@@ -1,0 +1,2054 @@
+[
+  {
+    "sentence_id":"TG-BTO-1426",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Huwag magsuot ng mamahaling alahas sa mataong pamilihan.",
+    "target_bikol":"Dae mag sul-ot ning mamahalon na alahas sa kadakol na taho.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1095",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Lubos akong nagpapasalamat sa kabutihang ipinakita mo.",
+    "target_bikol":"Sobrang gapasalamat ako sa kabuotan na pinahiling mo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0020",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Anong araw ngayon.",
+    "target_bikol":"Anong aldaw ngunyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0432",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Puwede po bang makatawad kahit sampung piso?",
+    "target_bikol":"Puwede po bang makitawat maski sampulong piso?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0398",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Nagluto ako ng pancit bihon para sa kaarawan niya.",
+    "target_bikol":"Nagluto ako ning pancit bihon para sa bertday niya.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1229",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Huwag mong kalimutan ang usapan natin sa Sabado.",
+    "target_bikol":"Dae mo lingwan ang hulonan nita sa sabado.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0256",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Salamat dahil hindi mo ako iniwan sa hirap.",
+    "target_bikol":"Mabalos ta dae mo ako hinubon sa sakit ning buhay.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1278",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Gumamit na lang ng torotot at kaldero para ligtas ang pagdiriwang.",
+    "target_bikol":"Mag gamit na sana ning torotor pati kaldero para iwas peligro.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0174",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Marami akong kailangang matutunan.",
+    "target_bikol":"Kadakol ko pang dapat manudan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1340",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Bahagi ng kasaysayan natin ang lumang tulay na iyan.",
+    "target_bikol":"Parte ning satuyang kasaysayan ang lumang tulay na iyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1448",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Ang ganda ng boses mo, kumanta ka pa ng isa!",
+    "target_bikol":"Ang gayon ning boses mo, magsaro ka pang kanta!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0608",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Nakabili na ako ng pasalubong para sa mga nasa bahay.",
+    "target_bikol":"Nakabakal na ako ning pasalubong para sa mga asa halong.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1507",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Hindi ko makakalimutan ang saya ng gabing iyon.",
+    "target_bikol":"Dae ko malilingwan ang ogma ning banggi na yung.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1028",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Ipagbawal ang ilegal na pagputol ng mga puno sa kagubatan.",
+    "target_bikol":"Bawalan ang ilegal na pagputol ning kahoy sa bukid.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1020",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Umaakyat ang magsasaka sa puno ng niyog para kumuha ng buko.",
+    "target_bikol":"Nagsakat yung magsasaka ning puno ning niyog para magkuha ning tipong.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0558",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Malamig ang aircon sa loob ng bus, magdala ka ng jacket.",
+    "target_bikol":"Malipot ang aircon sa laog ning bus, magdala ka ning jacket.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1232",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Ipagpaliban muna natin ito hanggang sa susunod na linggo.",
+    "target_bikol":"Ipalampas nguna nita ini hanggang sa masunod na semana.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0875",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Hindi tumitigil ang pagkatuto kahit nakatapos na sa pag-aaral.",
+    "target_bikol":"Dae gatunong ang pagkaadal maski nakatapos na sa pag-adal.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0650",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Huwag mong kalimutang inumin ang iyong maintenance na gamot.",
+    "target_bikol":"Dae mo pagringwan inumon su maintenance na bulong.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0325",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Naghahanda kami ng sorpresa para sa kaarawan ni Mama.",
+    "target_bikol":"Gahanda kami ning sorpresa para sa kaarawan ni Mama.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0053",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Mahal naman!",
+    "target_bikol":"Kaminahal man!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1202",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Kailangan nating makabalik bago dumilim.",
+    "target_bikol":"Kaipohan nitang makabirada duman bago mag dulom.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1451",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Mahilig akong makinig sa mga lumang awiting Pilipino.",
+    "target_bikol":"Mahilig ako magdangog sa mga lumang kantang pilipino.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0746",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Nagbukas sila ng bagong kainan sa sentro ng bayan.",
+    "target_bikol":"Nagbukas sinda ning bagong kaonan sa sentro ning banwa.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0062",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Kita tayo bukas.",
+    "target_bikol":"Mag hilingan kita saaga.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0783",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Mas mabilis matatapos ang trabaho kung magtutulungan tayo.",
+    "target_bikol":"Mas madari matapos ang trabaho kung matuluwangan kita.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0193",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Magkano ang lahat ng ito?",
+    "target_bikol":"Gurano ang gabos nang ito?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0755",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Nag-aalaga sila ng mga baboy at manok sa bakuran.",
+    "target_bikol":"Nag-alaga sinda ning mga orig buda manok sa bakudan ninda.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1193",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Parang kahapon lang nang magsimula tayo.",
+    "target_bikol":"Parang kasu hapon lang nung nagpuon kita.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1315",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Tawanan nang tawanan ang mga nanonood sa mga palaro.",
+    "target_bikol":"Gapaguluan ang mga gahiling sa mga pakawat.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0290",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Para rin sa ikabubuti mo ang sinasabi nila.",
+    "target_bikol":"Para man ini sa ikapalinas mo ang gi talam ninda.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1345",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Maraming salamat sa pag-imbita sa amin sa inyong handaan.",
+    "target_bikol":"Mabalos na grabe sa pab imbitar sa samuya sa inyong handaan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1405",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Mahalaga ang katotohanan sa pagbibigay ng salaysay.",
+    "target_bikol":"Importante ang katotohanan sa pagtao ning salaysay.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0861",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Gumawa ka ng iskedyul para sa pag-aaral araw-araw.",
+    "target_bikol":"Maggibo ka ning iskedyul para sa pag-adal ulu-aldaw.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0054",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Gusto ko nito!",
+    "target_bikol":"Gusto ko ninto!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0762",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Nagpapatahi ako ng uniporme sa mananahi sa kanto.",
+    "target_bikol":"Nagpatahi ako ning uniporme sa mananahi sa kanto.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1499",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Mag-stretching muna bago magsimula ang laro para hindi mapilayan.",
+    "target_bikol":"Mag stretching muna bago mag puon ang kawat para dae ka mapilayan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0490",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Magkano ang benta mo sa isang tali ng sitaw?",
+    "target_bikol":"Mamila ang pabakal mo sa sarong tali ning sitaw?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1460",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Nagsusulat siya ng tula at maikling kuwento sa kanyang kuwaderno.",
+    "target_bikol":"Nagsulat siya ning tula pati maikling kuwento sa kiyang suratan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0015",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Mag saing ka na.",
+    "target_bikol":"Mag sapna ka na.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0915",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Pakainin mo na ang aso at pusa sa labas.",
+    "target_bikol":"Pakaunon mo na yung ayam buda kuting sa luwas.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0213",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Nasaan ang charger ko?",
+    "target_bikol":"Asain ang charger ko?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1097",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Umaasa akong magiging mas maayos ang bukas.",
+    "target_bikol":"Gaasa ako na mas magiging maayos ang masunod na aldaw.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1215",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Taon-taon ay nagdiriwang kami ng piyesta sa barangay.",
+    "target_bikol":"Kada taon kami ga diwang ning piyesta sa barangay.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0214",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Mabilis maubos baterya nito.",
+    "target_bikol":"Madari maubos ang baterya kaini.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1032",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Sana umulan na nang bahagya para lumamig ang paligid.",
+    "target_bikol":"Sana mag ulan maski kadiit para maglipot ang palibot.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0138",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Nasaan ang aking bag?",
+    "target_bikol":"Asain ang saakong bag?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0141",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Kailangan kong pumasok sa trabaho.",
+    "target_bikol":"Kaipohan ko maglaog sa trabaho.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0570",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Huwag mong kalimutan ang iyong ID at tiket bago umalis.",
+    "target_bikol":"Dae mo pag lingwan ang saimong ID buda tiket bago ka mag hari.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0477",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Ayokong mabaon sa utang kaya nagtitipid ako.",
+    "target_bikol":"Habo kong mabaon sa utang kaya gatipid na ako.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1046",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Maraming palaka ang umaawit kapag umuulan sa gabi.",
+    "target_bikol":"Kadakol ang palaka na gakanta pag gaulans ning banggi.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0820",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Ilalaan ko ang bahagi ng bonus ko sa pag-iimpok.",
+    "target_bikol":"Itagma ko ang parte ning bonus ko sa pag-ipon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1450",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Anong paborito mong kantahin sa karaoke?",
+    "target_bikol":"Ano ang paborito mong kantahon sa karaoke?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0692",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Maghugas palagi ng kamay bago at pagkatapos kumain.",
+    "target_bikol":"Maghugas permina ning kamot bago buda pagkatapos magkaon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0142",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Papasok ako sa paaralan ngayon.",
+    "target_bikol":"Malaog na ako sa eskwelahan ngunyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0737",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Panggabi ang iskedyul ko sa trabaho ngayong buwan.",
+    "target_bikol":"Pangbanggi ang iskedyul ko sa trabaho ngunyan na bulan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1093",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Wala akong pinagsisisihan dahil ginawa ko ang lahat ng makakaya ko.",
+    "target_bikol":"Dae akong yapagsisihan ta alam ko man na ginibo ko gabos na makakaya ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1516",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Sana maulit muli ang masayang lakad natin.",
+    "target_bikol":"Sana mautro itong mga ilibahan ta.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0612",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Sana makabalik ulit tayo sa lugar na ito.",
+    "target_bikol":"Sana makabarik utro kita sa lugar na ini.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0344",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Palitan mo na ang mantika sa kawali dahil maitim na.",
+    "target_bikol":"Palitan mo na ang mantika sa kawali ta maitom na.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0700",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Huwag mong masyadong dibdibin ang mga problema.",
+    "target_bikol":"Dae mo masyadong dibdibon ang mga problema.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1227",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Paalalahanan mo ako bukas tungkol sa appointment ko.",
+    "target_bikol":"Ipagilumdum mo ako saaga manugnod sa appointment ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1352",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Huwag mag-panic, lumabas nang maayos at mabilis.",
+    "target_bikol":"Dae muna mag panic, magluwas ning maayos buda matuda.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0596",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Tatlong araw lang kami mananatili sa probinsya.",
+    "target_bikol":"Tulong aldaw lang kami ma awat sa probinsya.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0945",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Punasan mo ang mga paa mo sa basahan.",
+    "target_bikol":"Punasan mo ang mga bitis mo sa basahan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1200",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Gaano pa katagal bago tayo umalis?",
+    "target_bikol":"Gaano ka pa kaawat bago maghari?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1110",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Pag-isipan mo muna nang mabuti bago ka pumayag.",
+    "target_bikol":"Pag hurop huropan mo muna bago ka mag oho.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0392",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Ubos na ang inuming tubig sa galon.",
+    "target_bikol":"Ubos na su inumong tubig sa halon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0961",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Nagpagawa kami ng screen sa bintana para walang pumasok na lamok.",
+    "target_bikol":"Nagpagibo kami ning screen sa bintana para daeng maklaog na lamok.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1182",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Anong petsa ngayon sa kalendaryo?",
+    "target_bikol":"Anong petsa na ngunyan sa kalendaryo?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0718",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Magmumog ka ng tubig na may kaunting asin.",
+    "target_bikol":"Maglimogmog ka ning tubig na may diit na asin.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0098",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Naiintindihan ko na ngayon.",
+    "target_bikol":"Nasabutan ko na ngunyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0381",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Puwede po bang umorder ng isang kanin at isang sinigang?",
+    "target_bikol":"Puwede po bang magorder ning sarong kanin buda sarong sinigang?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0575",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Suotin mo palagi ang helmet kapag nagmomotor ka.",
+    "target_bikol":"Suluton mo permina ang helmet pag ga motor ka.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0418",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Kumukulo na ang tubig sa takure.",
+    "target_bikol":"Gakulo na ang tubig sa takure.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0439",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Pasensya na po, wala akong barya para sa isang libo.",
+    "target_bikol":"Patawadi na po, dae akong barya para sa sarong libo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0498",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Babalik na lang po ako sa susunod na linggo.",
+    "target_bikol":"Mabarik na lang tabi ako sa masunod na semana.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1457",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Ayokong manood ng nakakatakot na pelikula sa gabi.",
+    "target_bikol":"Habo ko manood ning nakatakot na pelikula pag banggi.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1385",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Huwag magsisindi ng posporo o lighter kung may amoy ng gas.",
+    "target_bikol":"Dae magsindi ning posporo o kaya lighter kung hangop gas.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0640",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Lagyan natin ng benda ang sugat para hindi maimpeksyon.",
+    "target_bikol":"Laagan nato ning benda ang lugad para dae maimpeksyon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0271",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Imbitado ba ang buong pamilya sa kasal?",
+    "target_bikol":"Imbitado daw ang buong pamilya sa kasal?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0246",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Alagaan mo nang mabuti ang nakababata mong kapatid.",
+    "target_bikol":"Bantayan mo malinas ang nakaka aki mong tugang.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0312",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Kahit malayo tayo, hindi kita malilimutan.",
+    "target_bikol":"Maski halayo kita, dae taka malilingwan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0455",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Nakagawa na ako ng listahan ng mga bibilhin sa grocery.",
+    "target_bikol":"Nakagibo na ako ning listahan ning mga bakalon sa grocery.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1134",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Maging mapagpasalamat sa maliliit na biyaya araw-araw.",
+    "target_bikol":"Maging mapagpasalamat sa diit na biyaya kada aldaw.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0853",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Plantsahin mo na ang uniporme mo para bukas.",
+    "target_bikol":"Plantsahon mo na ang uniporme mo para saaga.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0581",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Ihahatid kita hanggang sa sakayan ng jeep.",
+    "target_bikol":"Ihahatod taka hanggang sa sakayan ning jeep.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0372",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Kumain ka ng maraming gulay at prutas para lumakas ka.",
+    "target_bikol":"Magkaon ka ning dakol na gulay buda prutas para magkusog ka.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0733",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Naihanda ko na ang resume at mga dokumento ko.",
+    "target_bikol":"Naihanda ko na ang resume buda mga dokumento ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0431",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Sariwa pa ba ang mga gulay na ito, ate?",
+    "target_bikol":"Sariwa pa ba ang mga gulay na ini, ate?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0712",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Huminga ka nang malalim at kumalma ka muna.",
+    "target_bikol":"Maghinga ka ning halalom buda magkalma ka muna.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1213",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Linggo-linggo kaming nagsisimba nang sabay-sabay.",
+    "target_bikol":"Kada semana kaming ga simba na sabay-sabay.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0057",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Pahingi po ng tubig.",
+    "target_bikol":"Pahagad ning tubig.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1349",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Tumawag ka agad ng ambulansya!",
+    "target_bikol":"Mag apod deritso ning ambulansya!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0977",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Sobrang init ngayong tanghali, nakakapaso sa balat.",
+    "target_bikol":"Sobrang init na ngunyan na udto, nakapaso ning panit.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0235",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Si Kuya ang tumutulong sa pagpapaaral sa amin.",
+    "target_bikol":"Si Kuya ang ga tuwang sa pagpapaadal samo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0058",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Busog na ako.",
+    "target_bikol":"Basog na ako.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1051",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Inakyat namin ang mga hinog na santol.",
+    "target_bikol":"Sinakat namo ang mga hinog na santol.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0952",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Malinis na ang loob ng refrigerator, inalis ko na ang mga lumang pagkain.",
+    "target_bikol":"Malinig na ang laog ning refrigerator, hinari ko na ang mga lumang pagkaon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0286",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Naglalaro ang mga bata sa bakuran ngayon.",
+    "target_bikol":"Ga kawat ang mga aki sa bakudan mi ngunyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1216",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Paminsan-minsan lang kami nakakapamasyal sa mall.",
+    "target_bikol":"Minsan-minsan sana kami nakapasyar sa mall.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0496",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Saan po nakalagay ang mga gamit pangkusina?",
+    "target_bikol":"Sain tabi nakalaag ang mga gamit pangkusina?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0135",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Nag-aayos ako ng sarili ko.",
+    "target_bikol":"Ga ayos ako ning sadili ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0119",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Uuwi na ako ngayon.",
+    "target_bikol":"Maparibod na ako.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0656",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Sana normal ang lahat ng resulta ng laboratoryo ko.",
+    "target_bikol":"Sana normal lang gabos na resulta ning laboratoryo ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0394",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Wala na tayong gas sa tangke, hindi ako makaluto.",
+    "target_bikol":"Dae na kitang gas sa tangke, di ako makaluto.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1026",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Huwag magtapon ng plastik at basura sa ilog o dagat.",
+    "target_bikol":"Dae magsabod ning mga plastic pati basura sa salog o kaya dagat.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1440",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Nagbibisikleta kami ng mga kaibigan ko tuwing umaga ng Sabado.",
+    "target_bikol":"Gabisikleta kami ning mga kakawat ko kada aga ning sabado.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1474",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Naglalaro kami ng mobile games kapag break time.",
+    "target_bikol":"Gakawat kami mobile games pag break time.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0583",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Nakasakay na ako sa van, malapit na itong umalis.",
+    "target_bikol":"Nakasakay na ako sa van, halani na ining mag hari.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1142",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Nakakatuwa naman ang nangyari sa inyo.",
+    "target_bikol":"Nakagulo ang nangyari sa imo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0934",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Lilipat na sila sa bagong bahay sa susunod na buwan.",
+    "target_bikol":"Malipat na sinda ning bagong halong sa masunod na bulan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0622",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Gisingin mo ako kapag malapit na tayo sa bayan.",
+    "target_bikol":"Matahon mo ako pag halani na kita sa banwa.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0682",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Masakit ang tainga ko pagkatapos naming lumangoy.",
+    "target_bikol":"Masakit ang taringa ko pagkatapos namo mag langoy.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0835",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Huwag kang mangopya sa pagsusulit, maging tapat ka.",
+    "target_bikol":"Dae ka mangopya sa pagsusulit, maging tapat ka.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1391",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Itali o ikulong ang alagang aso para hindi makakagat ng dumadaan.",
+    "target_bikol":"Igapos o kaya ikulong ang alagang ayam para dae makakagat ning mga gaagi.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0111",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Masaya akong makasama ka.",
+    "target_bikol":"Maogma akong kaiba ka.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0928",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Paki-lock ng pinto at bintana bago matulog.",
+    "target_bikol":"Paki-lock ning pinto buda bintana bago magkatulog.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0602",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Naglakad na lang ako dahil walang masakyan.",
+    "target_bikol":"Naglakaw na lang ako ta daeng masakyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1416",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Sumunod agad kapag ipinag-utos ang paglikas.",
+    "target_bikol":"Magsunod agad kapag sinabihan na lumikas.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1348",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Tulong! Tulungan ninyo kami, may nasaktan dito!",
+    "target_bikol":"Tabang! tabangan nyo kami, igwang nakulgan uya!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0385",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Kaya ko na ito, ako na ang magbabayad ng pagkain natin.",
+    "target_bikol":"Kaya ko na ini, ako na ang mabayad ning mga pagkaon nato.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0822",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Maayos naman ang naging pagpapaalam niya sa kompanya.",
+    "target_bikol":"Malinas naman ang naging pagpa isi niya sa kompanya.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1210",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Sa makalawa na ang alis nila papuntang Maynila.",
+    "target_bikol":"Sa sunod na aldaw pa ag hari ninda papuntang Manila.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0110",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Sana ay maayos ang lahat.",
+    "target_bikol":"Sana malinas sana ang gabos.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1286",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Pupunta kami sa lamay mamayang gabi para makiramay.",
+    "target_bikol":"Mapunta kami aban-aban sa gadan para mki lamay.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0303",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Walang iwanan kahit anong pagsubok ang dumating.",
+    "target_bikol":"Daeng hubonan maski ano man pagsakit ang mag abot.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1141",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Naaaliw ako sa mga kuwento mo, nakakatawa talaga!",
+    "target_bikol":"Naaaliw ako sa mga istorya mo, nakagulo talaga!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1123",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Ayos lang matalo, ang mahalaga ay sinubukan mo.",
+    "target_bikol":"Ayos lang madaog, ang mahalaga pinurbaran mo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0992",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Kailangan na nating lumikas patungo sa evacuation center.",
+    "target_bikol":"Kaipohan ta na maglipat sa evacuation center.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0629",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Makati at masakit ang lalamunan ko kapag lumulunok.",
+    "target_bikol":"Magatol buda makulog ang lalamunan ko pag ga lunok.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0265",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Suportado kita sa lahat ng pangarap mo.",
+    "target_bikol":"Suportado taka sa gabos na pangarap mo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0579",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Pula pa ang ilaw trapiko, maghintay muna tayo.",
+    "target_bikol":"Pula pa yung ilaw trapiko, mag halat muna kita.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0266",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Ipinakilala na niya ang kasintahan niya sa kanyang pamilya.",
+    "target_bikol":"Ipapamidbid niya na ang katrato niya sa sainyang pamilya.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1173",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Patawarin mo ang mga nakasakit sa iyo para gumaan ang loob mo.",
+    "target_bikol":"Patawadun mo ang mga nakakulog saimo para gumaan ang pag mati mo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0164",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Mainit sa loob ng bahay.",
+    "target_bikol":"Mainit sa laog ning halong.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0589",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Saan po ako dapat lumipat ng jeep?",
+    "target_bikol":"Sain po ako dapat mag lipat ning jeep?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0623",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Nakarating din tayo sa wakas!",
+    "target_bikol":"Nakaabot man kita sa wakas!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0958",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Umiingit ang bisagra, lagyan natin ng kaunting langis.",
+    "target_bikol":"Ga-ingit ang bisagra, laagan nato ning diit na langis.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0340",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Masarap uminom ng mainit na kape tuwing umaga.",
+    "target_bikol":"Masilam mag inom ning mainit na kape kada aga.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1342",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Maganda ang kasuotan nilang barong at filipiniana.",
+    "target_bikol":"Magayunon ang sul'ot nindang barong buda filipinana.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0125",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Salamat sa oras mo.",
+    "target_bikol":"Mabalos sa oras mo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1488",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Nagkakape lang kami sa kapehan habang nagkukuwentuhan.",
+    "target_bikol":"Nagpkape lang kami sa kapehan habang ga istoryahan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0422",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Anong masarap na meryenda mamayang hapon?",
+    "target_bikol":"Anong masilam na meryenda aban-aban na hapon?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0335",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Sobrang anghang ng siling inilagay mo.",
+    "target_bikol":"Sobrang halat ning siling linaag mo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0397",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Ibabad mo muna sa tubig na may asin ang ampalaya.",
+    "target_bikol":"Ibabad mo na muna sa tubig na may asin su ampalaya.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0195",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Magtitipid muna ako ng pera.",
+    "target_bikol":"Matipid nguna ako ning imo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0108",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Mag-ingat ka palagi.",
+    "target_bikol":"Mag ingat ka pirmi.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0296",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Nagkausap kami ng dati kong kaklase sa palengke.",
+    "target_bikol":"Nagkahulon kami ning dari kong kaklase sa palengke.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0045",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Nasaan ang susi.",
+    "target_bikol":"Asain yung susi.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0192",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Kailangan ko ng bagong damit.",
+    "target_bikol":"Kaipohan ko na ning bagong bado.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0262",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Kailangan natin ng bukas na komunikasyon.",
+    "target_bikol":"Kaipohan ta ning bukas na paghuhulon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1277",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Iwasan ang mapanganib na paputok tuwing Bagong Taon.",
+    "target_bikol":"Likayan ang mga mapanganib na paputok kada bagong taon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1075",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Nawa'y ilayo tayo sa anumang panganib at sakuna.",
+    "target_bikol":"Lungod ihalayo kita sa anumang peligro asin kalamidad.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0118",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Maaga pa naman.",
+    "target_bikol":"Agap pa man.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0611",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Masaya ang naging biyahe namin kahit nakakapagod.",
+    "target_bikol":"Maogma ang naging biyahe namo maski nakapagal.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1402",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Suriin kung tunay ang perang papel bago tanggapin.",
+    "target_bikol":"Hilingon ning malinas kung tunay ang imo bago tanggapon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0641",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Masakit ang ngipin ko, kailangan kong pumunta sa dentista.",
+    "target_bikol":"Makulog ang tingo ko, kaipohan kong mag punta sa dentista.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1309",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"May paligsahan sa pagluluto ng tradisyonal na putahe.",
+    "target_bikol":"Igwng paulagan ning pagluto na tradisyonal na putahe.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0634",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Masakit ang likod ko sa kakabuhat ng mabibigat.",
+    "target_bikol":"Makulog ang likod ko sa kakabuhat ning magabat.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1371",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Nawawala ang maliit na bata sa loob ng mall.",
+    "target_bikol":"Nawawala yung saday na bata sa laog ning mall.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0807",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Magreretiro na si Tatay sa susunod na taon.",
+    "target_bikol":"Maretiro na si Tatay sa sunod na taon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1292",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Magpaparehistro ako para makaboto sa darating na halalan.",
+    "target_bikol":"Maparehestro ako nganeng makaboto sa masunod na botohan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0739",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Nagtatrabaho siya mula sa bahay gamit ang laptop.",
+    "target_bikol":"Gatrabaho siya sa halong gamit ang laptop.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1006",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Napakalinaw ng tanawin ng Bulkang Mayon ngayong umaga.",
+    "target_bikol":"Malinaw hilingon ang bulkang mayon ngunyan na aga.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0708",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Kailangan niya ng sapat na pahinga at nutrisyon.",
+    "target_bikol":"Kaipohan niya ning sapat na pahingalo buda nutrisyon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0314",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Nagpapasalamat ako na ikaw ang naging kaibigan ko.",
+    "target_bikol":"Gapasalamat ako ta ika ang naging barkada ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0749",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Maaga ang pagpunta ng mga magsasaka sa palayan.",
+    "target_bikol":"Agap ang pagpunta ning mga magsasaka sa palayan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1400",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"May tumawag na nagpapanggap na taga-bangko, scam pala iyon.",
+    "target_bikol":"May nag tawag na gapanggap na taga bangko, scam palan yung.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1096",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Kuntento na ako sa simpleng buhay na mayroon kami.",
+    "target_bikol":"Kuntento na ako sa simpleng buhay na igwa kami.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0959",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"May anay na yata ang kahoy na dingding sa likod.",
+    "target_bikol":"Yaanay na ata ang kahoy sa likod ning dingding.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0433",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Suki naman po ako dito, bigyan niyo na ako ng tawad.",
+    "target_bikol":"Suki man po ako digdi, tauhan niyo na ako ning tawad.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0740",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Kailangan ng mabilis na internet para sa online na trabaho.",
+    "target_bikol":"Kaipohan ning mabilis na internet para sa online na trabaho.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0917",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Paliguan natin ang aso ngayong Linggo.",
+    "target_bikol":"Karigusan nato su ayam ngunyan na Linggo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0867",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Nagkaroon kami ng field trip sa museo noong nakaraang buwan.",
+    "target_bikol":"Nagkaigwa kami ning field trip sa museo kang nakaaging bulan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1100",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Lahat ng problema ay may solusyon.",
+    "target_bikol":"Gabos na problema igwang solusyon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0331",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Paborito ko ang sinigang na baboy na maraming gulay.",
+    "target_bikol":"Paoborito ko ang sinigang na orig na dakol ning gulay.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1410",
+    "domain_category":"Emergency, Safety & Law",
+    "source_tagalog":"Ilayo ang mga matutulis na bagay at posporo sa mga bata.",
+    "target_bikol":"Ihalayo ang bata sa mga matarum na bagay buda posporo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1228",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"May appointment ako sa bangko ng alas diyes.",
+    "target_bikol":"May appointment ako sa bangko ning alas diyes.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0095",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Hindi kita maintindihan.",
+    "target_bikol":"Dae taka nasabutan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0885",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Mag-igib tayo ng tubig sa timba habang malakas pa ang tulo.",
+    "target_bikol":"Mag-igib kita ning tubig sa timba habang makusog pa ang ilig.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0230",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Miss na miss ko na ang mga kapatid ko.",
+    "target_bikol":"Napungaw na ako sa mga tugang ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1062",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Tumulong ang mga residente sa pag-apula ng apoy.",
+    "target_bikol":"Nagtabang ang mag residente sa pag palong ning karayo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0358",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Maglagay ka pa ng konting paminta at suka.",
+    "target_bikol":"Maglaag ka pa ning diit na paminta buda suka.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1483",
+    "domain_category":"Hobbies, Sports & Leisure",
+    "source_tagalog":"Naglatag kami ng banig sa ilalim ng malaking puno.",
+    "target_bikol":"Naglatag kami ning dakulang banig sa dakulang puno.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1311",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Masaya ang pista ng patron sa aming bayan tuwing Mayo.",
+    "target_bikol":"Maogma ang pista ning patron sa samuyang banwa kada mayo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1037",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Magpalit ka agad ng tuyong damit para hindi ka sipunin.",
+    "target_bikol":"Magparin-og ka agad ning bado para dae ka sipunon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0524",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Salamat po sa pagbili, balik po kayo!",
+    "target_bikol":"Salamat tabi sa pagbakal, barik po kamo!",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0858",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Ang edukasyon ang pinakamagandang pamana ng magulang.",
+    "target_bikol":"Ang edukasyon ang pinakamagayong pamana ning magurang.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0365",
+    "domain_category":"Food, Cooking & Dining",
+    "source_tagalog":"Gusto mo bang kumain ng halo-halo ngayong mainit ang panahon?",
+    "target_bikol":"Gusto mo ba magkaon ning halo-halo ngunyan na mainit ang panahon?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0158",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Nauuhaw na ako.",
+    "target_bikol":"Napaha ako.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0104",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Seryoso ka ba?",
+    "target_bikol":"Seryoso ka baya?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1322",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Sana ay laging payapa at maunlad ang ating komunidad.",
+    "target_bikol":"Dapat pirming payapa buda sagana ang satuyang komunidad.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1040",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Nagsisimula nang bumaba ang hamog sa gabi.",
+    "target_bikol":"Gasimula na magbaba ang hamog pag banggi.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0931",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Sira ang kandado ng gate, kailangan nang palitan.",
+    "target_bikol":"Uyag ang kandado ning gate, kaipohan nang palitan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1321",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Magdasal tayo bago kumain at bago matulog.",
+    "target_bikol":"Magdasal kita bag'o magkaon buda magkatulog.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1000",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Lumabas tayo sa malawak na lugar pagkatapos ng lindol.",
+    "target_bikol":"Magluwas kita sa mayang na lugar pagkatapos ning lindol.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1082",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Huwag kang magdesisyon kapag galit ka.",
+    "target_bikol":"Dae ka magdesisyon kapag nauyam ka.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0794",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Ipadala mo sa akin ang file sa pamamagitan ng email.",
+    "target_bikol":"Ipadala mo sako ang dokumento sa pagpadala gamit email.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1304",
+    "domain_category":"Community, Culture & Celebrations",
+    "source_tagalog":"Ipagmalaki natin ang mayamang kultura at tradisyon ng ating rehiyon.",
+    "target_bikol":"Ihambog ta ang mayaman na kultura buda tradisyon kang satong rehiyon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0462",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Nag-order ako ng bagong tsinelas online.",
+    "target_bikol":"Nag-order ako nign bagong tsinelas online.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0883",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Tumutulo ang gripo sa banyo, kailangan nang ayusin.",
+    "target_bikol":"Gatulo ang gripo sa banyo, kaipohan nang ayuson.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0212",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Kailangan kong i-charge ang cellphone ko.",
+    "target_bikol":"Kaipohan ko i-charge ang cellphone ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1155",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Excited na ako sa mga mangyayari sa susunod na taon.",
+    "target_bikol":"Excited na ako sa mga mangyayari sa masunod na taon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0809",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Mahirap humanap ng permanenteng trabaho ngayon.",
+    "target_bikol":"Masakit maghanap ning permanenteng trabaho ngunyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0939",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Ilipat natin ang mesa malapit sa bintana.",
+    "target_bikol":"Ilipat nato ang lamesa halani sa bintana.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0559",
+    "domain_category":"Travel, Directions & Transportation",
+    "source_tagalog":"Na-flat ang gulong ng sasakyan sa gitna ng daan.",
+    "target_bikol":"Na-flat su gulong ning sasakyan sa tahaw ning agihan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0220",
+    "domain_category":"Daily Activities & Common Expressions",
+    "source_tagalog":"Maraming salamat sa araw na ito.",
+    "target_bikol":"Mabalos sa kaaldawan na ini.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0897",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Ilagay sa marumihan ang mga pinaghubarang damit.",
+    "target_bikol":"Ilaag sa laagan kan labahan ang mga hinubang bado.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0493",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Mabigat ang pinamili ko, tulungan mo akong magbuhat.",
+    "target_bikol":"Magabat ang binalakal ko, tuwangan mo akong magbuhat.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1029",
+    "domain_category":"Weather, Nature & Disasters",
+    "source_tagalog":"Nagkakaroon ng tagtuyot kapag matagal na hindi umuulan.",
+    "target_bikol":"Magkakaigwa ning tagtuyot kapag awat na dae nag ulan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0672",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Medyo bumuti na ang pakiramdam ko kaysa kahapon.",
+    "target_bikol":"Medyo nagayad-ayad na ang namatian ko kesa kasuhapon.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0251",
+    "domain_category":"Family, Friends & Relationships",
+    "source_tagalog":"Lagi siyang nandiyan kapag may problema ako.",
+    "target_bikol":"Pirmi siyang ajan pag problemado ako.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0857",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Pumirma na ang lahat ng guro ko sa clearance.",
+    "target_bikol":"Nagpirma na ang gabos na titser ko sa clearance.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1156",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Medyo nakakalungkot magpaalam sa mga nakasanayan.",
+    "target_bikol":"Medyo nakamundo magpaalam sa mga nakasanayan mo.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0051",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"May iba pa ba kayong kulay?",
+    "target_bikol":"Igwa pang ibang kulay nito?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0771",
+    "domain_category":"Work, Livelihood & Business",
+    "source_tagalog":"Naglista ako ng lahat ng kita at gastos ngayong araw.",
+    "target_bikol":"Naglista ako ning gabos na tubo buda gastos ngunyan na aldaw.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0457",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Ubos na ang toothpaste at sabong panlaba sa bahay.",
+    "target_bikol":"Ubos na ang toothpaste buda sabong panlaba sa halong.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1238",
+    "domain_category":"Time, Dates & Planning",
+    "source_tagalog":"Sa hinaharap, gusto kong magkaroon ng tahimik na buhay.",
+    "target_bikol":"Gusto ko magka igwang malumoy na buhay sa namatian ko ngunyan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-1111",
+    "domain_category":"Emotions, Thoughts & Opinions",
+    "source_tagalog":"Nalilito ako kung alin sa dalawa ang pipiliin ko.",
+    "target_bikol":"Namumulong ako kung ano sa duwa ang pipilion ko.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0025",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Saan tayo magkikita.",
+    "target_bikol":"Sain kita mahilingan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0901",
+    "domain_category":"Home, Chores & Household Repairs",
+    "source_tagalog":"Paplantsahin ko ang mga uniporme mamayang gabi.",
+    "target_bikol":"Iplantsa ko ang mga uniporme aban-aban na banggi.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0723",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Nagpapasalamat ako na malusog at ligtas ang buong pamilya.",
+    "target_bikol":"Gapasalamat ako na malusog buda ligtas ang buong pamilya.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0492",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Bumili ako ng isang sakong bigas para sa buong buwan.",
+    "target_bikol":"Nagbakal ako ning sarong sakong bagas para sa buong bulan.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0510",
+    "domain_category":"Shopping, Market & Money",
+    "source_tagalog":"Magkano ang bayad sa pagpapadala ng pera?",
+    "target_bikol":"Mamila ang bayad sa pag gapadala ning imo?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0087",
+    "domain_category":"Everyday Conversation & Greetings",
+    "source_tagalog":"Anong ginagawa mo ngayon?",
+    "target_bikol":"Anong gigibo mo ngunyan?",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0828",
+    "domain_category":"School, Education & Learning",
+    "source_tagalog":"Nawala ang pambura at lapis ko sa bag.",
+    "target_bikol":"Nawala ang pambura buda lapis ko sa bag.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  },
+  {
+    "sentence_id":"TG-BTO-0699",
+    "domain_category":"Health, Body & Medical Care",
+    "source_tagalog":"Nakakawala ng stress ang malalim na paghinga.",
+    "target_bikol":"Nakakawala ning stress ang halalom na paghinga.",
+    "source_lang":"tgl_Latn",
+    "target_lang":"bcl_South",
+    "split":"test"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "source_file": "DATA_expanded.xlsx",
+  "dialect": "Bato Bikol (Southern Catanduanes Bikol - bcl_South)",
+  "source_lang": "tgl_Latn",
+  "target_lang": "bcl_South",
+  "raw_rows_in_sheet1": 1673,
+  "blank_or_untranslated_removed": 148,
+  "corrupted_or_identical_removed": 5,
+  "duplicate_sources_removed": 3,
+  "final_unique_clean_pairs": 1517,
+  "source_rows_normalized": 194,
+  "target_rows_normalized": 1486,
+  "splits": {
+    "train": 1061,
+    "validation": 228,
+    "test": 228,
+    "zero_data_leakage_passed": true
+  },
+  "domain_distribution": {
+    "Everyday Conversation & Greetings": 130,
+    "Family, Friends & Relationships": 105,
+    "Health, Body & Medical Care": 100,
+    "Work, Livelihood & Business": 100,
+    "Home, Chores & Household Repairs": 100,
+    "Weather, Nature & Disasters": 100,
+    "Emotions, Thoughts & Opinions": 100,
+    "Travel, Directions & Transportation": 99,
+    "Food, Cooking & Dining": 99,
+    "Shopping, Market & Money": 98,
+    "Daily Activities & Common Expressions": 92,
+    "Community, Culture & Celebrations": 85,
+    "Time, Dates & Planning": 85,
+    "Hobbies, Sports & Leisure": 85,
+    "Emergency, Safety & Law": 85,
+    "School, Education & Learning": 52,
+    "Technology, Phone & Social Media": 2
+  }
+}

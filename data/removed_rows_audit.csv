@@ -1,0 +1,9 @@
+﻿domain_category,source_tagalog,target_bikol,removal_reason,sentence_id,source_lang,target_lang
+"Food, Cooking & Dining",Luto na ba ang kanin sa rice cooker?,luto na ba ang kanin sa rice cooker?,untranslated_identical_to_source,,,
+"Shopping, Market & Money",Huling presyo na po ba iyan?,huling presyo na po ba iyan?,untranslated_identical_to_source,,,
+"Shopping, Market & Money",Puwede po bang magpalista muna sa tindahan?,puwede po bang magpalista muna sa tindahan?,untranslated_identical_to_source,,,
+"Travel, Directions & Transportation",May shortcut ba papunta sa kabilang barangay?,may shortcut ba papunta sa kabilang barangay?,untranslated_identical_to_source,,,
+"Technology, Phone & Social Media",Malabo ang kuha ng kamera kapag madilim.,nigga,corrupted_target,,,
+Everyday Conversation & Greetings,Matagal na tayong hindi nagkita.,Awat na kitang dae gahilingan.,duplicate_source,TG-BTO-0006,tgl_Latn,bcl_South
+Everyday Conversation & Greetings,Pabili po.,Mabakal tabi.,duplicate_source,TG-BTO-0057,tgl_Latn,bcl_South
+Everyday Conversation & Greetings,Maraming salamat.,Dios mabalos.,duplicate_source,TG-BTO-0064,tgl_Latn,bcl_South
